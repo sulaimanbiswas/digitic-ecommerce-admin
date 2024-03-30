@@ -96,7 +96,7 @@ const Categories = () => {
               type="primary"
               shape="circle"
               className="d-flex justify-content-center align-items-center bg-info"
-              icon={<RiEditLine style={{ width: "20px" }} />}
+              icon={<RiEditLine style={{ width: "21px" }} />}
             />
           </Link>
           <Button
