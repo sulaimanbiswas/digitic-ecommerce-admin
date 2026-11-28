@@ -1,8 +1,13 @@
-# React + Vite
+# Digitic E-commerce Admin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Admin panel for the Digitic e-commerce store.
 
-Currently, two official plugins are available:
+## Tech
+React, Vite, Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Product and order management
+- Dashboard for store admins
+
+## Getting started
+Install dependencies with npm install, then run npm run dev.
